@@ -45,7 +45,7 @@ form.addEventListener('submit', function(event){
         text2.style.backgroundColor = '#fdf0d5'
         text3.textContent = name + ' got a D'
         text4.textContent = score + ' out of 100. Passed, but there is room to improve.'
-    }else if(score >= 40 && score < 44){
+    }else if(score >= 40 && score < 45){
         text2.textContent = 'E'
         text2.style.color = '#b45309'
         text2.style.backgroundColor = '#fdf0d5'

@@ -1,6 +1,12 @@
 # Smart Grade Calculator
 
-A simple browser-based grade calculator that accepts a student's name and score, then displays the corresponding letter grade and a short result message.
+## Description
+
+A simple browser-based tool that accepts a student's name and score, then instantly displays the corresponding letter grade and a short result message. The interface validates scores and makes it easy to calculate and reset results.
+
+## About
+
+Smart Grade Calculator uses a standard 0-100 grading scale to give students, teachers, and tutors a quick way to check performance. It requires no account, build step, or backend and runs directly in a modern web browser.
 
 ## Features
 

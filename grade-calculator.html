@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculate a student's letter grade instantly from a score out of 100 with the Smart Grade Calculator.">
     <title>Smart Grade Calculator</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -14,8 +15,8 @@
 </head>
 
 <body class="bg-[#e9eef7]">
-    <div
-        class="m-auto h-screen grid grid-col mt-[20px] shadow-[0_20px_50px_-20px_rgba(20,33,61,0.35)] rounded-bl-[20px] rounded-br-[20px]  max-w-[440px] w-full ">
+    <main
+        class="m-auto min-h-screen grid grid-col py-[20px] shadow-[0_20px_50px_-20px_rgba(20,33,61,0.35)] rounded-bl-[20px] rounded-br-[20px] max-w-[440px] w-full">
         <div
             class="bg-[#14213d] pl-[30px] pt-[30px] rounded-tl-[20px] rounded-tr-[20px] pb-[25px] flex flex-col gap-[5px]">
             <p class="text-[30px] text-[#ffffff] font-bold leading-tight font-sans">Grade calculator</p>
@@ -57,8 +58,15 @@
                         calculate grade.</p>
                 </div>
             </div>
+            <section class="border-t border-[#e8edf6] mx-[30px] py-[20px]" aria-labelledby="about-heading">
+                <h2 id="about-heading" class="text-[#14213d] font-sans font-bold text-[17px]">About this calculator</h2>
+                <p class="mt-[6px] text-[#5b6786] font-sans text-[14px] leading-[1.6]">
+                    Smart Grade Calculator converts a student's score out of 100 into a letter grade and gives a brief
+                    explanation of the result.
+                </p>
+            </section>
         </div>
-    </div>
+    </main>
     <script src="grade-calculator.js"></script>
 </body>
 
