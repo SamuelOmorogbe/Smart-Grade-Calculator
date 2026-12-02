@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+
+</head>
+<body class="bg-[#e9eef7]">
+    <div class="m-auto h-screen grid grid-col mt-[20px] shadow-[0_20px_50px_-20px_rgba(20,33,61,0.35)] rounded-bl-[20px] rounded-br-[20px]  max-w-[440px] w-full ">
+        <div class="bg-[#14213d] pl-[30px] pt-[30px] rounded-tl-[20px] rounded-tr-[20px] pb-[25px] flex flex-col gap-[5px]"><p class="text-[30px] text-[#ffffff] font-bold leading-tight font-sans">Grade calculator</p>
+            <p class="text-[#b8c4de]">Enter a student's score to see their grade.</p>
+        </div>
+        <div class="bg-[#ffffff] rounded-bl-[20px] rounded-br-[20px]">
+            <form action="" class="flex flex-col pl-[30px]  gap-[30px]   " >
+                <div class="flex flex-col gap-[15px]">
+                    <label  class="text-[#14213d] pt-[35px] text-[17px] font-sans font-bold">Student's name</label>
+                    <input type="text" id="name" required placeholder="e.g. Excellence Samuel" class="border-[2px] border-[#d5dcec] rounded-[10px] focus:ring-4  focus:ring-[#2f5bea]/15 outline-none focus:border-[#2f5bea] duration-[0.3s] transition-all ease-in-out bg-[#f7f9fd] text-[#14213d] text-[17px] font-sans font-[600] py-[10px] pl-[18px] pr-[20px] mr-[30px]">
+                </div>
+                <div class="flex flex-col gap-[15px] relative">
+                    <label  class="text-[#14213d]  text-[17px] font-sans font-bold">Student's score</label>
+                    <input type="number" id="num" required placeholder="0"  class="border-[2px] focus:ring-4 focus:ring-[#2f5bea]/15 outline-none focus:border-[#2f5bea] duration-[0.3s] transition-all ease-in-out border-[#d5dcec] rounded-[10px]  bg-[#f7f9fd] text-[#14213d] text-[17px] font-sans font-[600] py-[10px] pl-[18px] max-[433px]:pr-[70px] pr-[51px] mr-[30px]">
+                    <span class="absolute text-[17px] text-[#9aa5bf] font-[500] max-[461px]:left-[280px] max-[433px]:left-[250px] top-[53px] left-[330px]">/100</span>
+                    <p id="text1"></p>
+                </div>
+                <div class="flex gap-[12px]">
+                    <button class=" flex-1 text-center py-[10px]  mr-[10px] bg-[#2f5bea] hover:bg-[#1f46c8] rounded-[9px] text-white text-[16px] font-[500]"  id="but" type="submit">Calculate grade</button>
+                    <button class="px-[30px] py-[10px] mr-[27px] bg-transparent border-[2px] border-[#d5dcec] hover:bg-[#d5dcec] rounded-[9px] text-[#14213d] text-[16px] font-[500]"  id="but2" type="reset">Reset</button>
+                </div>
+            </form>
+            <p class="mx-6 my-[25px] border-t-2 border-dashed border-[#d5dcec]"></p>
+            <p class="text-[#5b6786] font-sans text-[17px] font-[500] pl-[30px] pb-[15px]">Result</p>
+            <div class="flex pl-[30px] gap-[20px] pb-[20px]">
+                <p id="text2" class="text-[44px] shrink-0 font-extrabold bg-[#9aa5bf] pl-[35px] pr-[35px] rounded-[10px] py-[10px] ">-</p>
+                <div >
+                    <p id="text3" class="text-[#14213d] font-sans font-[700] text-[21px]">No result yet</p>
+                    <p  id="text4" class="text-[#5b6786] font-sans font-[500]">Enter a name and score, then press calculate grade.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="grade-caculator.js"></script>
+</body>
+</html>
