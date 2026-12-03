@@ -2,19 +2,20 @@
 
 ## Description
 
-A simple browser-based tool that accepts a student's name and score, then instantly displays the corresponding letter grade and a short result message. The interface validates scores and makes it easy to calculate and reset results.
+Smart Grade Calculator is a browser-based tool that accepts a student's name and score, then displays the corresponding letter grade and a short result message.
 
 ## About
 
-Smart Grade Calculator uses a standard 0-100 grading scale to give students, teachers, and tutors a quick way to check performance. It requires no account, build step, or backend and runs directly in a modern web browser.
+The calculator uses a 0-100 grading scale to give students, teachers, and tutors a quick way to check performance. It requires no account, build step, or backend and runs directly in a modern web browser.
 
 ## Features
 
 - Calculate grades for scores from 0 to 100
-- Validate that scores are whole numbers
+- Validate that scores are whole numbers within the supported range
 - Display the student name, grade, and score
 - Reset the form and result
-- Responsive interface styled with Tailwind CSS
+- Responsive layout styled with Tailwind CSS and `style.css`
+- Accessible form labels and keyboard-visible focus states
 
 ## Grade Scale
 
@@ -34,14 +35,16 @@ Scores outside this range or scores that are not whole numbers are reported as i
 No build step or package installation is required.
 
 1. Clone or download this repository.
-2. Open `grade-calculator.html` in a modern web browser.
+2. Open `index.html` in a modern web browser.
 
-The page uses Tailwind CSS from a CDN, so an internet connection is needed to load the styles.
+The page loads Tailwind CSS from a CDN, so an internet connection is needed for the Tailwind styling.
 
 ## Project Files
 
-- `grade-calculator.html` - Page structure and user interface
+- `index.html` - Page structure, form, and responsive Tailwind classes
+- `style.css` - Global styling and grade badge transition
 - `grade-calculator.js` - Form validation and grade calculation logic
+- `assets/` - Favicon and app icon files
 
 ## Usage
 
