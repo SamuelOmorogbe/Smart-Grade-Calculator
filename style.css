@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+body > main[class] {
+    width: 100%;
+    max-width: 440px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    grid-template-rows: auto 1fr;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#text2 {
+  background: linear-gradient(90deg, #ebe4dc, #d9d0d3);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .header {
+        padding: 24px 20px 20px;
+    }
+
+    .header > p:first-child {
+        font-size: 26px;
+    }
+
+    main form[class] {
+        gap: 24px;
+        padding-left: 20px;
+    }
+
+    main form input {
+        width: calc(100% - 20px);
+        margin-right: 20px;
+    }
+
+    main form .relative > span {
+        right: 48px;
+        left: auto;
+    }
+
+    main form > div:last-child {
+        gap: 10px;
+        padding-right: 20px;
+    }
+
+    main form button {
+        margin-right: 0;
+    }
+
+    main form #but2 {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    #text2 {
+        padding-right: 24px;
+        padding-left: 24px;
+        font-size: 40px;
+    }
+
+    main > div > div.flex {
+        gap: 14px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #text3 {
+        font-size: 19px;
+    }
+
+    section[aria-labelledby="about-heading"] {
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+}
+
+@media (max-width: 360px) {
+    main form > div:last-child {
+        flex-direction: column;
+        padding-right: 20px;
+    }
+
+    main form #but2 {
+        width: 100%;
+    }
+
+    #text2 {
+        padding-right: 18px;
+        padding-left: 18px;
+        font-size: 36px;
+    }
+
+    main > div > div.flex {
+        gap: 12px;
+    }
+}
